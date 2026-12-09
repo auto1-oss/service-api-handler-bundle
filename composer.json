@@ -1,6 +1,7 @@
 {
   "name": "auto1-oss/service-api-handler-bundle",
   "license": "MIT",
+  "abandoned": true,
   "type": "auto1-bundle",
   "description": "Auto1 Service API Handler Bundle for creating micro-services with PHP",
   "authors": [
